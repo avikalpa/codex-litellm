@@ -22,8 +22,11 @@
 
 ## Required Release-Gate Models
 These are not the whole allowlist. They are the current mandatory live checks before release.
-- non-agentic compatibility: `vercel/hub-edge/gpt-oss-120b`
 - agentic release gate: `vercel/hub-edge/minimax-m2.5`
+
+## Deprecated Compatibility Models
+- `vercel/hub-edge/gpt-oss-120b`
+- Deprecated non-agentic models are not release gates. Use them only for explicit compatibility/debugging work.
 
 ## Evidence Sources
 - Artificial Analysis model inventory
