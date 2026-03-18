@@ -6,9 +6,9 @@ fixture="${1:-mini-web}"
 profile="${2:-/home/user/.codex-litellm-debug}"
 
 models=(
-  "vercel/hub-edge/deepseek-v3.2-thinking"
-  "vercel/hub-edge/minimax-m2.5"
-  "vercel/hub-edge/kimi-k2.5"
+  "vercel/deepseek-v3.2-thinking"
+  "vercel/minimax-m2.5"
+  "vercel/kimi-k2.5"
 )
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
