@@ -1,15 +1,10 @@
 # codex-litellm
 
-Use it with `npx`:
+## Quick start
 
-```bash
-npx @avikalpa/codex-litellm
-```
-
-Or install it globally:
-
-```bash
-npm install -g @avikalpa/codex-litellm
+```sh
+curl -fsSL https://raw.githubusercontent.com/yggdrasilhq/yggterm/main/scripts/install.sh | sh
+ynpx @avikalpa/codex-litellm
 ```
 
 `codex-litellm` is upstream Codex CLI with a maintained LiteLLM patchset.
@@ -35,19 +30,9 @@ This project is strongest when you want Codex as the interface and LiteLLM as th
 
 ## 2. Install
 
-Use `npx` if you want the lightest possible start:
-
-```bash
-npx @avikalpa/codex-litellm
-```
-
-Use a global install if you want the command available everywhere:
-
-```bash
-npm install -g @avikalpa/codex-litellm
-```
-
-This installs the command:
+The quick start installs yggterm, which includes `ynpm` and `ynpx`, then
+downloads and launches the latest verified package generation. This installs
+the command:
 
 ```bash
 codex-litellm
@@ -300,7 +285,7 @@ If a model behaves badly:
 
 If install fails:
 1. Verify GitHub Releases is reachable.
-2. Re-run `npm install -g @avikalpa/codex-litellm`.
+2. Re-run `ynpx @avikalpa/codex-litellm` (ynpm keeps the last verified generation).
 3. If your platform is unsupported, build from source.
 
 Common mistakes:
